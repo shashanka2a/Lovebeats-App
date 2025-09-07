@@ -73,7 +73,7 @@ export function SwipeCards() {
           <div className="w-10 h-10 bg-[#E94B61] rounded-full flex items-center justify-center">
             <span className="text-white">💕</span>
           </div>
-          <span className="text-xl text-[#333333]">LoveBeats</span>
+          <span className="text-xl text-[#333333]">LoveBytes</span>
         </div>
         <div className="flex gap-2">
           <Button

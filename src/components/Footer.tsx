@@ -8,7 +8,7 @@ export function Footer() {
           <div>
             <div className="flex items-center gap-2 mb-4">
               <Heart className="w-6 h-6 text-[#E94B61]" />
-              <span className="text-xl">LoveBeats</span>
+              <span className="text-xl">LoveBytes</span>
             </div>
             <p className="text-white/70">
               Find love through the movies and music you both adore.
@@ -55,7 +55,7 @@ export function Footer() {
             </div>
           </div>
           <div className="text-white/70 text-sm">
-            © 2025 LoveBeats. All rights reserved.
+            © 2025 LoveBytes. All rights reserved.
           </div>
         </div>
       </div>

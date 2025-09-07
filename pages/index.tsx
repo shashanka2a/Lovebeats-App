@@ -59,7 +59,7 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>LoveBeats Landing Page</title>
+        <title>LoveBytes Landing Page</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       </Head>
       <AppProvider>

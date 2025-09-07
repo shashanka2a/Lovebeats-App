@@ -9,7 +9,7 @@ export function Testimonials() {
     },
     {
       name: "Alex & Jordan",
-      story: "LoveBeats connected us through our indie music taste. Our first date was at a concert for a band we both loved. Perfect match!",
+      story: "LoveBytes connected us through our indie music taste. Our first date was at a concert for a band we both loved. Perfect match!",
       image: "https://images.unsplash.com/photo-1618436210414-9722c3e87d8f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtdXNpYyUyMGhlYWRwaG9uZXMlMjByb21hbnRpY3xlbnwxfHx8fDE3NTcxODk5MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
     },
     {

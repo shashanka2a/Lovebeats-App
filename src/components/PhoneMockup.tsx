@@ -7,7 +7,7 @@ export function PhoneMockup() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <h2 className="text-3xl md:text-4xl mb-6 text-[#333333]">
-              See LoveBeats in Action
+              See LoveBytes in Action
             </h2>
             <p className="text-lg text-[#333333]/70 mb-8 leading-relaxed">
               Swipe through profiles curated by your entertainment preferences. Our AI understands your taste in movies and music to find truly compatible matches.
@@ -33,7 +33,7 @@ export function PhoneMockup() {
             <div className="relative mx-auto max-w-sm">
               <ImageWithFallback
                 src="https://images.unsplash.com/photo-1669850850090-54237ab4a4a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzbWFydHBob25lJTIwbW9ja3VwJTIwYXBwJTIwc2NyZWVufGVufDF8fHx8MTc1NzE4NjMwOXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
-                alt="LoveBeats app mockup on smartphone"
+                alt="LoveBytes app mockup on smartphone"
                 className="w-full h-auto rounded-2xl shadow-2xl"
               />
               

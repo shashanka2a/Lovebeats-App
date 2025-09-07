@@ -1,7 +1,7 @@
 
-  # LoveBeats Landing Page
+  # LoveBytes Landing Page
 
-  This is a code bundle for LoveBeats Landing Page. The original project is available at https://www.figma.com/design/fxwThY131QpkRLerJR7UsR/LoveBeats-Landing-Page.
+  This is a code bundle for LoveBytes Landing Page. The original project is available at https://www.figma.com/design/fxwThY131QpkRLerJR7UsR/LoveBytes-Landing-Page.
 
   ## Running the code
 

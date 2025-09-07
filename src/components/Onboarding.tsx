@@ -51,7 +51,7 @@ export function Onboarding() {
             <div className="w-12 h-12 bg-[#E94B61] rounded-full flex items-center justify-center">
               <span className="text-white text-xl">💕</span>
             </div>
-            <span className="text-2xl text-[#333333]">LoveBeats</span>
+            <span className="text-2xl text-[#333333]">LoveBytes</span>
           </div>
           <CardTitle className="text-[#333333]">Welcome to Love!</CardTitle>
         </CardHeader>

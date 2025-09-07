@@ -23,7 +23,7 @@ export function Features() {
     <section className="py-20 px-4 bg-white">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-3xl md:text-4xl text-center mb-4 text-[#333333]">
-          Why Choose LoveBeats?
+          Why Choose LoveBytes?
         </h2>
         <p className="text-lg text-center text-[#333333]/70 mb-16 max-w-2xl mx-auto">
           Experience dating like never before with our cutting-edge features designed for meaningful connections.
